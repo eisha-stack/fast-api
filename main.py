@@ -7,8 +7,10 @@ def greet():
     return products
 
 products = [
-    Product(1,"phone","128 GB",99,10),
-    Product(2,"Laptop","Gaming laptop",9999,2)
+    Product(id=1,name="phone",description="128 GB",price=99,quantity=10),
+    Product(id=2,name="Laptop",description="Gaming laptop",price=9999,quantity=2),
+    Product(id=2,name="Tab",description="Smart Tab",price=8999,quantity=2),
+    Product(id=2,name="Speakers",description="Smart Speakers",price=5999,quantity=2)
 ]
 
 @app.get('/products')
