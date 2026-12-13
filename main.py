@@ -4,7 +4,7 @@ app = FastAPI()
 
 @app.get('/')
 def greet():
-    return products
+    return "Hello World"
 
 products = [
     Product(id=1,name="phone",description="128 GB",price=99,quantity=10),
